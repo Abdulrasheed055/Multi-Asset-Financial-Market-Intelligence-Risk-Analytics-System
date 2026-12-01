@@ -242,6 +242,7 @@ A normalised performance analysis is therefore required for a fairer comparison.
 **Visualisation:** Historical Closing Prices of Four Technology Stocks.
 
 ---
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_15_0.png)
 
 ## 7.2 Normalised Stock Performance Analysis
 
@@ -323,7 +324,7 @@ This provides an initial reason to investigate volatility and downside risk usin
 
 **Visualisation:** Daily Stock Returns Distribution.
 
----
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_15_0.png)
 
 ## 7.4 Daily Trading Volume Analysis
 
