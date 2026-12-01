@@ -229,7 +229,7 @@ Alphabet experienced a substantial decline around late 2022, followed by a stron
 **Amazon (AMZN)**
 
 Amazon experienced a pronounced decline around late 2022, with its adjusted closing price falling from approximately $170 to around $85 before recovering during the later observation period.
-![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_13_0.png)
+
 
 ### Business Interpretation
 
@@ -240,9 +240,9 @@ However, nominal share prices alone cannot determine which stock delivered the s
 A normalised performance analysis is therefore required for a fairer comparison.
 
 **Visualisation:** Historical Closing Prices of Four Technology Stocks.
-
+![Dashboard]
 ---
-![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_15_0.png)
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_16_0.png)
 
 ## 7.2 Normalised Stock Performance Analysis
 
@@ -285,6 +285,7 @@ The normalised chart is more appropriate than the nominal price chart for compar
 The visual estimates should be checked against the exact calculated ending index values before publishing definitive performance rankings. Total price return is calculated separately in the risk summary.
 
 **Visualisation:** Normalised Stock Performance (Starting Value = 100).
+
 ![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_14_0.png)
 ---
 
@@ -360,6 +361,8 @@ A more comprehensive liquidity analysis would require bid–ask spreads, order-b
 
 **Visualisation:** Daily Trading Volume Across Four Stocks.
 
+
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_16_0.png)
 ---
 
 ## 7.5 Average Trading Volume Comparison
@@ -469,6 +472,7 @@ Higher historical volatility indicates greater variability in daily returns.
 
 Volatility is not the same as the probability of loss, and it does not distinguish between positive and negative price movements.
 
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_21_0.png)
 ## 8.4 Maximum Drawdown
 
 Maximum drawdown measures the largest percentage decline from a previous historical price peak to a subsequent trough.
@@ -585,6 +589,7 @@ The project includes the following core visualisations:
 These visualisations provide complementary views of financial market performance and risk.
 
 ---
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_20_2.png)
 
 # 11. Technology Stack and Tools
 
