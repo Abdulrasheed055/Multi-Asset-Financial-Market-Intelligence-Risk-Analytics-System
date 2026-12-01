@@ -284,7 +284,7 @@ The normalised chart is more appropriate than the nominal price chart for compar
 The visual estimates should be checked against the exact calculated ending index values before publishing definitive performance rankings. Total price return is calculated separately in the risk summary.
 
 **Visualisation:** Normalised Stock Performance (Starting Value = 100).
-
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_14_0.png)
 ---
 
 ## 7.3 Daily Stock Returns Distribution
