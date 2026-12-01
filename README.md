@@ -229,6 +229,7 @@ Alphabet experienced a substantial decline around late 2022, followed by a stron
 **Amazon (AMZN)**
 
 Amazon experienced a pronounced decline around late 2022, with its adjusted closing price falling from approximately $170 to around $85 before recovering during the later observation period.
+![Dashboard](https://github.com/Abdulrasheed055/Multi-Asset-Financial-Market-Intelligence-Risk-Analytics-System/blob/main/output_13_0.png)
 
 ### Business Interpretation
 
